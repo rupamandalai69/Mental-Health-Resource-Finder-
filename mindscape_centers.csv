@@ -1,0 +1,74 @@
+center_id,center_name,state,city,region,care_type,contact
+1,Shanti Wellness Center,Gujarat,Vadodara,West,Outpatient,contact@shantiwellness.in
+2,Aarogya Mental Care,Maharashtra,Mumbai,West,Inpatient,aarogya@mentalcare.in
+3,Manasvi Health Hub,Delhi,New Delhi,North,Rehabilitation,info@manasvihub.in
+4,Samvedana Therapy Center,Karnataka,Bengaluru,South,Therapy,samvedana@therapy.in
+5,Antarang Peace Clinic,Tamil Nadu,Chennai,South,Counseling,antar@peaceclinic.in
+6,Jeevan Jyoti Wellness,Rajasthan,Jaipur,North,Outpatient,jeevan@jyotiwellness.in
+7,Maitri Mental Health Center,Punjab,Amritsar,North,Inpatient,maitri@mentalhealth.in
+8,Chetna Healing Hub,Kerala,Kochi,South,Therapy,chetna@healinghub.in
+9,Prerna Care Clinic,Uttar Pradesh,Lucknow,North,Counseling,prerna@careclinic.in
+10,Manobal Wellness Center,West Bengal,Kolkata,East,Rehabilitation,manobal@wellness.in
+11,Ujjwal Mind Care,Haryana,Gurugram,North,Outpatient,ujjwal@mindcare.in
+12,Saathi Therapy Hub,Telangana,Hyderabad,South,Therapy,saathi@therapyhub.in
+13,Navchetna Healing Center,Bihar,Patna,East,Counseling,navchetna@healing.in
+14,Asha Mental Wellness,Madhya Pradesh,Bhopal,Central,Inpatient,asha@mentalwellness.in
+15,Manodhairya Clinic,Odisha,Bhubaneswar,East,Rehabilitation,manodhairya@clinic.in
+16,Santulan Therapy Center,Goa,Panaji,West,Therapy,santulan@therapy.in
+17,Hridaya Healing Hub,Himachal Pradesh,Shimla,North,Counseling,hridaya@healinghub.in
+18,Nirmal Mind Care,Assam,Guwahati,East,Outpatient,nirmal@mindcare.in
+19,Saanjh Wellness Center,Jharkhand,Ranchi,East,Inpatient,saanjh@wellness.in
+20,Manas Shakti Clinic,Chhattisgarh,Raipur,Central,Counseling,manas@shakticlinic.in
+21,Disha Healing Hub,Gujarat,Surat,West,Therapy,disha@healinghub.in
+22,Aarambh Wellness Center,Maharashtra,Pune,West,Outpatient,aarambh@wellness.in
+23,Samarpan Therapy Clinic,Delhi,Dwarka,North,Counseling,samarpan@therapy.in
+24,Manthan Mental Care,Karnataka,Mysuru,South,Inpatient,manthan@mentalcare.in
+25,Shubharambh Healing Center,Tamil Nadu,Coimbatore,South,Rehabilitation,shubharambh@healing.in
+26,Santosh Wellness Hub,Rajasthan,Udaipur,North,Therapy,santosh@wellness.in
+27,Maitree Care Center,Punjab,Ludhiana,North,Counseling,maitree@carecenter.in
+28,Chetna Therapy Clinic,Kerala,Thiruvananthapuram,South,Therapy,chetna@therapy.in
+29,Prerna Healing Hub,Uttar Pradesh,Kanpur,North,Outpatient,prerna@healinghub.in
+30,Manobal Care Center,West Bengal,Siliguri,East,Inpatient,manobal@carecenter.in
+31,Ujjwal Wellness Clinic,Haryana,Faridabad,North,Counseling,ujjwal@wellness.in
+32,Saathi Healing Hub,Telangana,Warangal,South,Therapy,saathi@healinghub.in
+33,Navchetna Therapy Center,Bihar,Gaya,East,Outpatient,navchetna@therapy.in
+34,Asha Healing Clinic,Madhya Pradesh,Indore,Central,Counseling,asha@healing.in
+35,Manodhairya Wellness Hub,Odisha,Cuttack,East,Therapy,manodhairya@wellness.in
+36,Santulan Care Center,Goa,Margao,West,Inpatient,santulan@carecenter.in
+37,Hridaya Therapy Clinic,Himachal Pradesh,Manali,North,Counseling,hridaya@therapy.in
+38,Nirmal Healing Hub,Assam,Dibrugarh,East,Outpatient,nirmal@healinghub.in
+39,Saanjh Therapy Center,Jharkhand,Jamshedpur,East,Therapy,saanjh@therapy.in
+40,Manas Shakti Wellness,Chhattisgarh,Bilaspur,Central,Rehabilitation,manas@shaktiwellness.in
+41,Anandam Wellness Center,Gujarat,Ahmedabad,West,Outpatient,anandam@wellness.in
+42,Sukoon Healing Hub,Maharashtra,Nagpur,West,Therapy,sukoon@healinghub.in
+43,Mantrana Therapy Center,Delhi,Rohini,North,Counseling,mantrana@therapy.in
+44,Sparsh Mental Care,Karnataka,Mangalore,South,Inpatient,sparsh@mentalcare.in
+45,Shubham Wellness Clinic,Tamil Nadu,Madurai,South,Rehabilitation,shubham@wellness.in
+46,Santosh Care Center,Rajasthan,Kota,North,Therapy,santosh@carecenter.in
+47,Maitree Healing Hub,Punjab,Jalandhar,North,Counseling,maitree@healinghub.in
+48,Chetna Wellness Center,Kerala,Kozhikode,South,Outpatient,chetna@wellness.in
+49,Prerna Therapy Clinic,Uttar Pradesh,Varanasi,North,Therapy,prerna@therapy.in
+50,Manobal Healing Hub,West Bengal,Howrah,East,Counseling,manobal@healinghub.in
+51,Ujjwal Care Center,Haryana,Panipat,North,Outpatient,ujjwal@carecenter.in
+52,Saathi Wellness Clinic,Telangana,Nizamabad,South,Therapy,saathi@wellness.in
+53,Navchetna Healing Hub,Bihar,Muzaffarpur,East,Counseling,navchetna@healinghub.in
+54,Asha Therapy Center,Madhya Pradesh,Gwalior,Central,Therapy,asha@therapy.in
+55,Manodhairya Care Clinic,Odisha,Sambalpur,East,Outpatient,manodhairya@careclinic.in
+56,Santulan Wellness Hub,Goa,Vasco da Gama,West,Inpatient,santulan@wellness.in
+57,Hridaya Healing Center,Himachal Pradesh,Dharamshala,North,Therapy,hridaya@healing.in
+58,Nirmal Therapy Clinic,Assam,Silchar,East,Counseling,nirmal@therapy.in
+59,Saanjh Healing Hub,Jharkhand,Dhanbad,East,Outpatient,saanjh@healinghub.in
+60,Manas Shakti Therapy,Chhattisgarh,Durg,Central,Therapy,manas@shaktitherapy.in
+61,Anandam Healing Hub,Gujarat,Rajkot,West,Counseling,anandam@healinghub.in
+62,Sukoon Therapy Center,Maharashtra,Aurangabad,West,Therapy,sukoon@therapy.in
+63,Mantrana Wellness Clinic,Delhi,Karol Bagh,North,Outpatient,mantrana@wellness.in
+64,Sparsh Healing Hub,Karnataka,Hubli,South,Therapy,sparsh@healinghub.in
+65,Shubham Therapy Center,Tamil Nadu,Trichy,South,Counseling,shubham@therapy.in
+66,Santosh Healing Hub,Rajasthan,Ajmer,North,Outpatient,santosh@healinghub.in
+67,Maitree Wellness Clinic,Punjab,Bathinda,North,Therapy,maitree@wellness.in
+68,Chetna Care Center,Kerala,Alappuzha,South,Counseling,chetna@carecenter.in
+69,Prerna Wellness Hub,Uttar Pradesh,Meerut,North,Outpatient,prerna@wellness.in
+70,Manobal Therapy Clinic,West Bengal,Durgapur,East,Therapy,manobal@therapy.in
+71,Ujjwal Healing Hub,Haryana,Hisar,North,Counseling,ujjwal@healinghub.in
+72,Saathi Care Center,Telangana,Khammam,South,Outpatient,saathi@carecenter.in
+73,Navchetna Wellness Clinic,Bihar,Darbhanga,East,Therapy,navchetna@wellness
